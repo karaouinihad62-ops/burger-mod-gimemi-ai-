@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "GSG",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bread"
+    },
+    "G": {
+      "item": "minecraft:golden_apple"
+    },
+    "S": {
+      "item": "minecraft:cooked_beef"
+    }
+  },
+  "result": {
+    "item": "wonderburger:wonder_burger",
+    "count": 1
+  }
+}
